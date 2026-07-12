@@ -1,0 +1,10 @@
+streamlit>=1.38.0
+fpdf2>=2.7.9
+
+# ---- Phase 2 (uncomment when integrating real LLM / agent / vector memory) ----
+# anthropic>=0.34.0
+# openai>=1.40.0
+# langgraph>=0.2.0
+# langchain>=0.2.0
+# faiss-cpu>=1.8.0
+# sentence-transformers>=3.0.0

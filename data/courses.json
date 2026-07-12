@@ -1,0 +1,40 @@
+{
+  "Python Basics": [
+    {"title": "Python for Everybody", "provider": "Coursera", "level": "Beginner", "url": "https://www.coursera.org/specializations/python", "hours": 40},
+    {"title": "Automate the Boring Stuff with Python", "provider": "Udemy", "level": "Beginner", "url": "https://automatetheboringstuff.com/", "hours": 20},
+    {"title": "CS50's Introduction to Programming with Python", "provider": "edX", "level": "Beginner", "url": "https://cs50.harvard.edu/python/", "hours": 30}
+  ],
+  "Math & Statistics": [
+    {"title": "Mathematics for Machine Learning", "provider": "Coursera", "level": "Beginner", "url": "https://www.coursera.org/specializations/mathematics-machine-learning", "hours": 60},
+    {"title": "Statistics 110: Probability", "provider": "Harvard OCW", "level": "Intermediate", "url": "https://projects.iq.harvard.edu/stat110", "hours": 40},
+    {"title": "Linear Algebra - Essence of Linear Algebra", "provider": "YouTube (3Blue1Brown)", "level": "Beginner", "url": "https://www.3blue1brown.com/topics/linear-algebra", "hours": 8}
+  ],
+  "Machine Learning": [
+    {"title": "Machine Learning Specialization", "provider": "Coursera (Andrew Ng)", "level": "Intermediate", "url": "https://www.coursera.org/specializations/machine-learning-introduction", "hours": 80},
+    {"title": "Hands-On Machine Learning with Scikit-Learn & TensorFlow", "provider": "Book/O'Reilly", "level": "Intermediate", "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/", "hours": 60},
+    {"title": "Fast.ai Practical Deep Learning", "provider": "fast.ai", "level": "Intermediate", "url": "https://course.fast.ai/", "hours": 50}
+  ],
+  "Deep Learning": [
+    {"title": "Deep Learning Specialization", "provider": "Coursera (deeplearning.ai)", "level": "Advanced", "url": "https://www.coursera.org/specializations/deep-learning", "hours": 100},
+    {"title": "Dive into Deep Learning", "provider": "d2l.ai", "level": "Advanced", "url": "https://d2l.ai/", "hours": 70}
+  ],
+  "LLMs & Prompt Engineering": [
+    {"title": "ChatGPT Prompt Engineering for Developers", "provider": "DeepLearning.AI", "level": "Beginner", "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/", "hours": 3},
+    {"title": "LLM University", "provider": "Cohere", "level": "Intermediate", "url": "https://cohere.com/llmu", "hours": 25},
+    {"title": "Building Systems with the ChatGPT API", "provider": "DeepLearning.AI", "level": "Intermediate", "url": "https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/", "hours": 4}
+  ],
+  "AI Agents": [
+    {"title": "LangChain for LLM Application Development", "provider": "DeepLearning.AI", "level": "Intermediate", "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/", "hours": 4},
+    {"title": "AI Agents in LangGraph", "provider": "DeepLearning.AI", "level": "Advanced", "url": "https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/", "hours": 5},
+    {"title": "Building Agentic RAG with LlamaIndex", "provider": "DeepLearning.AI", "level": "Advanced", "url": "https://www.deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex/", "hours": 4},
+    {"title": "Multi AI Agent Systems with crewAI", "provider": "DeepLearning.AI", "level": "Advanced", "url": "https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/", "hours": 4}
+  ],
+  "Vector Databases & RAG": [
+    {"title": "Vector Databases: from Embeddings to Applications", "provider": "DeepLearning.AI", "level": "Intermediate", "url": "https://www.deeplearning.ai/short-courses/vector-databases-embeddings-applications/", "hours": 4},
+    {"title": "FAISS Documentation & Tutorials", "provider": "Meta AI / Facebook Research", "level": "Intermediate", "url": "https://faiss.ai/", "hours": 6}
+  ],
+  "MLOps & Deployment": [
+    {"title": "MLOps Specialization", "provider": "Coursera (deeplearning.ai)", "level": "Advanced", "url": "https://www.coursera.org/specializations/machine-learning-engineering-for-production-mlops", "hours": 60},
+    {"title": "Streamlit Docs & Deployment Guide", "provider": "Streamlit", "level": "Beginner", "url": "https://docs.streamlit.io/", "hours": 10}
+  ]
+}

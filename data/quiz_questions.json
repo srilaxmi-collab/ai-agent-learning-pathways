@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "topic": "Python",
+    "question": "What will `len([1, 2, 3, [4, 5]])` return in Python?",
+    "options": ["5", "4", "3", "Error"],
+    "answer": "4"
+  },
+  {
+    "id": 2,
+    "topic": "Python",
+    "question": "Which keyword defines a function in Python?",
+    "options": ["func", "def", "function", "lambda only"],
+    "answer": "def"
+  },
+  {
+    "id": 3,
+    "topic": "Math",
+    "question": "In machine learning, what does a 'gradient' generally point toward?",
+    "options": ["Direction of steepest descent", "Direction of steepest ascent", "The mean of the dataset", "Nothing meaningful"],
+    "answer": "Direction of steepest ascent"
+  },
+  {
+    "id": 4,
+    "topic": "Math",
+    "question": "What is the dot product of two orthogonal (perpendicular) vectors?",
+    "options": ["1", "-1", "0", "Undefined"],
+    "answer": "0"
+  },
+  {
+    "id": 5,
+    "topic": "Machine Learning",
+    "question": "Which of these is an example of unsupervised learning?",
+    "options": ["Linear Regression", "K-Means Clustering", "Logistic Regression", "Decision Tree Classification"],
+    "answer": "K-Means Clustering"
+  },
+  {
+    "id": 6,
+    "topic": "Machine Learning",
+    "question": "What problem does overfitting describe?",
+    "options": ["Model performs well on train and test data", "Model performs poorly everywhere", "Model memorizes training data but generalizes poorly", "Model has too few parameters"],
+    "answer": "Model memorizes training data but generalizes poorly"
+  },
+  {
+    "id": 7,
+    "topic": "LLMs",
+    "question": "What is 'temperature' in an LLM API call primarily used to control?",
+    "options": ["Model size", "Randomness/creativity of output", "Token cost", "API latency"],
+    "answer": "Randomness/creativity of output"
+  },
+  {
+    "id": 8,
+    "topic": "LLMs",
+    "question": "What does RAG stand for in the context of LLM applications?",
+    "options": ["Random Access Generation", "Retrieval-Augmented Generation", "Ranked Attention Gating", "Recurrent Answer Grouping"],
+    "answer": "Retrieval-Augmented Generation"
+  },
+  {
+    "id": 9,
+    "topic": "AI Agents",
+    "question": "In an agentic system, what is the main purpose of a 'tool'?",
+    "options": ["To style the chat UI", "To let the agent take actions beyond text generation (e.g. search, calculate, call APIs)", "To store model weights", "To compress prompts"],
+    "answer": "To let the agent take actions beyond text generation (e.g. search, calculate, call APIs)"
+  },
+  {
+    "id": 10,
+    "topic": "AI Agents",
+    "question": "What does a vector database primarily enable in an AI agent's memory system?",
+    "options": ["Faster CPU execution", "Semantic similarity search over past information", "Encrypting user data", "Rendering charts"],
+    "answer": "Semantic similarity search over past information"
+  }
+]
